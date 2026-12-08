@@ -1,5 +1,5 @@
 {
-    "lastModified": "2026-12-04",
+    "lastModified": "2026-12-08",
     "items": [
         {
             "id": 101,
@@ -2220,6 +2220,58 @@
                             "rst_DisplayHelpText": "The URL(s) of resources or web pages relating to the current record. Include http:// or https:// <br>\\nIf there is a primary URL, turn on the special URL field in the record type definition (Attributes) form., which will become a hotlink.",
                             "dty_ID": 986,
                             "dty_Type": "freetext",
+                            "dty_PtrTargetRectypeIDs": [],
+                            "dty_SemanticReferenceURL": null,
+                            "trm_TreeID": null,
+                            "trm_Label": null,
+                            "trm_Description": null,
+                            "rst_RequirementType": "recommended",
+                            "rst_MaxValues": 1,
+                            "vocabTerms": null
+                        }
+                    ]
+                },
+                {
+                    "sectionName": "Review",
+                    "fields": [
+                        {
+                            "rst_DisplayName": "review_status",
+                            "rst_DisplayHelpText": "Status of record\\'s preparation for public view.",
+                            "dty_ID": 1183,
+                            "dty_Type": "enum",
+                            "dty_PtrTargetRectypeIDs": [],
+                            "dty_SemanticReferenceURL": null,
+                            "trm_TreeID": 9696,
+                            "trm_Label": "_record review vocab",
+                            "trm_Description": "Terms about records\\' quality check / review status.",
+                            "rst_RequirementType": "required",
+                            "rst_MaxValues": 1,
+                            "vocabTerms": [
+                                {
+                                    "label": "Action required",
+                                    "description": "The record contains information that requires a review.",
+                                    "url": null,
+                                    "id": 9697
+                                },
+                                {
+                                    "label": "Open",
+                                    "description": "The record is newly created and/or in process.",
+                                    "url": null,
+                                    "id": 9698
+                                },
+                                {
+                                    "label": "Publish",
+                                    "description": "The record has been approved for publication. It\\'s accuracy has been verified.",
+                                    "url": null,
+                                    "id": 9699
+                                }
+                            ]
+                        },
+                        {
+                            "rst_DisplayName": "status_notes",
+                            "rst_DisplayHelpText": "Information to help with review of this entity.",
+                            "dty_ID": 1102,
+                            "dty_Type": "blocktext",
                             "dty_PtrTargetRectypeIDs": [],
                             "dty_SemanticReferenceURL": null,
                             "trm_TreeID": null,
