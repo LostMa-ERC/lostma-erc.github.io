@@ -107,7 +107,7 @@ const Partners = () => {
 const Bottom = () => {
     return (
         <div className="flex px-6 mt-16 pt-10 gap-4">
-            <Image className='flex-none w-fit h-[48px] object-contain'
+            <Image className='flex-none w-auto h-[96px] object-contain'
                 src={LOSTMA_LOGO} alt='LostMa logo' />
             <p className='grow my-0 text-[10px] font-normal md:text-[12px]'>
                 &copy; 2025 LostMa-ERC | All rights reserved.<br/>
