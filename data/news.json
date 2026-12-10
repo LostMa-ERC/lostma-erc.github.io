@@ -1,4 +1,36 @@
 [ 
+                             {
+    "start": "2027-01-11",
+    "category": "Event",
+    "title": "Participation to an event",
+    "detail": "11 January, 2027",
+    "description": "1 project for the Master Humanités Numériques Hackathon Week",
+    "location": {
+            "venue": "École nationale des chartes",
+            "city": "Paris, France"
+        },
+        "link": {
+            "page": false,
+            "label": "Project Overview",
+            "url": "https://hn.chartes.psl.eu/blog/hackathons-2027-projets/"
+        }
+  },
+           {
+    "start": "2026-12-15",
+    "category": "Event",
+    "title": "Participation to an event",
+    "detail": "15 December, 2025",
+    "description": "Communication at the CultureLab seminar",
+    "location": {
+            "venue": "École nationale des chartes",
+            "city": "Paris, France"
+        },
+        "link": {
+            "page": false,
+            "label": "Conference Program",
+            "url": "https://www.culturelab.psl.eu/fr/actualites/seminaire-du-culturelab"
+        }
+  },
      {
         "start": "2026-10-16",
         "category": "Other",
