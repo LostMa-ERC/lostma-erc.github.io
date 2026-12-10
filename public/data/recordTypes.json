@@ -4265,7 +4265,7 @@
                         },
                         {
                             "rst_DisplayName": "page_ranges",
-                            "rst_DisplayHelpText": "A formatted string that represents the numbering on the beginning and end of an uninterrupted series of pages. <br>When a range of pages, separate the two numbers with a hyphen, i.e. \\\"1r-4v\\\". <br>When a single page, do not include separator, i.e. \\\"1r\\\".",
+                            "rst_DisplayHelpText": "A formatted string representing the numbering of an uninterrupted series of pages. <br>For a page range, use a hyphen, e.g. \\\"1r-4v\\\". <br>For a single page, omit the separator, e.g. \\\"1r\\\". <br>Leave empty for unnumbered fragments.",
                             "dty_ID": 1322,
                             "dty_Type": "freetext",
                             "dty_PtrTargetRectypeIDs": [],
@@ -4273,7 +4273,7 @@
                             "trm_TreeID": null,
                             "trm_Label": null,
                             "trm_Description": null,
-                            "rst_RequirementType": "required",
+                            "rst_RequirementType": "recommended",
                             "rst_MaxValues": 0,
                             "vocabTerms": null
                         }
@@ -4540,7 +4540,7 @@
                             "trm_TreeID": null,
                             "trm_Label": null,
                             "trm_Description": null,
-                            "rst_RequirementType": "required",
+                            "rst_RequirementType": "forbidden",
                             "rst_MaxValues": 1,
                             "vocabTerms": null
                         }
