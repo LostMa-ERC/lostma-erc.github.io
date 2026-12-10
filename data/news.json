@@ -15,11 +15,69 @@
             "url": "https://hn.chartes.psl.eu/blog/hackathons-2027-projets/"
         }
   },
+                     {
+        "start": "2027-01-06",
+        "category": "Publication",
+        "title": "Evaluating Computational Phylogenetics for Textual Transmission: a Study based on Simulated and Empirical Data",
+        "detail": ["Jean-Baptiste Camps", "Ulysse Godreau", "Benedetta Salvati"],
+        "description": "Evaluating the efficiency of stemmatological methods is a problem hindered by the lack of ground truth data. In this paper, we build a model to simulate textual variation, with parameters selected to match real historical examples, drawn from the tradition of a work of Chrétien de Troyes. Using this model, we simulate textual traditions, and use them to evaluate a wide array of cladistic-based stemmatological methods, from classic distance-based approaches to maximum likelihood, maximum parsimony and Bayesian phylogenetics. Results show that homoplasy may be more frequent than true scribal innovation, at least in the traditions envisioned. They also show that maximum likelihood, maximum parsimony, and Bayesian inference with carefully selected priors (in particular, a relaxed clock and a Fossilised Birth-Death tree prior), are the best performing methods, without a clear difference between them. Bootstrapping and taking majority-rule consensus trees at 50% also outperforms single point estimates, on all methods except neighbour-joining, maybe because these consensus trees better reflect the 'hard' polytomies that can exist in stemmatological data. Finally, Bayesian inference seem to be very sensitive to prior choices, especially tree prior and clock model. These two last results point to improvements when the theoretical differences between continuous species evolution and discrete manuscript transmission were partly remedied, hinting at the need to transpose phylogenetic approaches to the specifics of text transmission.",
+        "link": {
+            "page": false,
+            "label": "Read Online",
+            "url": "https://enc.hal.science/hal-05897415v1"
+        },
+        "image": "/images/camps_godreau_al_2027.png",
+        "pub_category": "Communication"
+    },
+                     {
+        "start": "2027-01-06",
+        "category": "Publication",
+        "title": "Robust Rhymes or Stable Stresses? Testing Stability and Discriminativeness of Stylometric Features",
+        "detail": ["Théo Moins", "Damien Conceicao", "Mathias Garnier", "Cecile Vermaas", "Jean-Baptiste Camps"],
+        "description": "Stylometric attribution in medieval texts must contend with an instability of features under scribal transmission. Therefore, large variation across every feature family is compounded by genuine uncertainty about which level a given signal actually reflects: authorial (idiolect), textual (specific to a given work) or scribal (specific to a witness). A stylometric feature (lemmas, function words, rhyme words or prosodic stress patterns) is only a good candidate for attribution if it maximises dispersion between authors while remaining stable within a given author. We test this directly rather than inferring it from classifier accuracy: using a corpus of Old French octosyllabic verse by three securely attributed authors (33 fragments sampled from 11 manuscript witnesses of 6 works) we fit a four-level nested Permutational multivariate analysis of variance (PERMANOVA, [2]) that estimates feature dispersion at each level (authors, texts within authors, witnesses within texts, residuals within witnesses). We compare the results on the different feature families across a range of n-gram sizes and culling thresholds. We show that no family is at once maximally stable and maximally discriminative, but rhymes and stress patterns are the best candidates. In particular, rhymes emerge as the most reliable witness to authorship: the rhyme position is constrained by the verse itself, leaving scribes little room to rewrite it. Stress patterns match those authorial values only when they keep the word-boundary separator, and are then perturbed by copying themselves.",
+        "link": {
+            "page": false,
+            "label": "Read Online",
+            "url": "https://enc.hal.science/hal-05897421v1"
+        },
+        "image": "/images/moins_conceicao_al_2027.png",
+        "pub_category": "Communication"
+    },
+                     {
+        "start": "2027-01-06",
+        "category": "Publication",
+        "title": "Using Citations to Estimate the Richness of Lost Literary Heritage: the case of Latin Archaic Poetry",
+        "detail": ["Émilie Guidi", "Théo Moins", "Jean-Baptiste Camps"],
+        "description": "Some past cultural productions only survive through indirect testimonies. In the case of literary texts, this sometimes means survival only through citations in other texts, with no manuscript of the original ever having reached us. In this paper, we examine the fragments of Latin Archaic poetry, a non-dramatic corpus of 2080 citations transmitted by 167 sources across thirteen centuries, attested exclusively through indirect quotation in later grammatical, commentary, and literary texts. We develop a model inspired by capture/recapture approaches used in biodiversity studies, adapted here to a thinned Poisson process that separates a text's intrinsic citability from a source's transmission effort. We show that the total number of texts produced, S, is not identifiable from citation counts alone, since truncated, heavy-tailed count data cannot distinguish a handful of near-invisible texts from a much larger number of equally near-invisible ones. We therefore introduce an identifiable alternative, S(τ ), the number of texts whose probability of being cited exceeds a threshold τ , together with a model-free bound, calibrated coverage, stability under prior perturbation, and agreement between two otherwise-disagreeing parametric families. Our current results indicate that about fifty archaic texts had at least an even chance of being cited by later literary, exegetical and grammatical traditions, and about eighty had at least a one-in-five chance, with transmission effort concentrated overwhelmingly in a handful of sources.",
+        "link": {
+            "page": false,
+            "label": "Read Online",
+            "url": "https://enc.hal.science/hal-05897444v1"
+        },
+        "image": "/images/guidi_moins_al_2027.png",
+        "pub_category": "Communication"
+    },
+              {
+    "start": "2027-01-06",
+    "category": "Event",
+    "title": "Participation to an event",
+    "detail": "6 January, 2027",
+    "description": "3 communications at the CHR 2027 conference",
+    "location": {
+            "venue": "Centre for Digital Humanities, Cultures and Media",
+            "city": "Manchester, United Kingdom"
+        },
+        "link": {
+            "page": false,
+            "label": "Conference Program",
+            "url": "https://2027.computational-humanities-research.org/programme_full/"
+        }
+  },
            {
     "start": "2026-12-15",
     "category": "Event",
     "title": "Participation to an event",
-    "detail": "15 December, 2025",
+    "detail": "15 December, 2027",
     "description": "Communication at the CultureLab seminar",
     "location": {
             "venue": "École nationale des chartes",
@@ -30,6 +88,18 @@
             "label": "Conference Program",
             "url": "https://www.culturelab.psl.eu/fr/actualites/seminaire-du-culturelab"
         }
+  },
+             {
+    "start": "2026-11-17",
+    "category": "Event",
+    "title": "Participation to an event",
+    "detail": "17 November, 2027",
+    "description": "Bayesian Phylogenetics / Stemmatology Workshop",
+    "location": {
+            "venue": "Universiteit Antwerpen",
+            "city": "Antwerpen, Belgium"
+        },
+        "link": null
   },
      {
         "start": "2026-10-16",
